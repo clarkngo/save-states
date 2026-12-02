@@ -83,7 +83,7 @@ The lesson no one taught you, learned the hard way.
 
 ### 3. Corrupted Save — 🟡 collecting
 A childhood event that reset how you saw something (safety, trust, a parent).
-- Entries: —
+- Entries: journal/2026-12-02-tied-to-porch-post.md
 
 ### 4. Hidden Stat — 🟡 collecting
 A trait or fear shaping your choices long before you noticed it.
@@ -91,7 +91,7 @@ A trait or fear shaping your choices long before you noticed it.
 
 ### 5. NPC Dialogue — 🟡 collecting
 A relative or authority figure whose one line you still carry.
-- Entries: —
+- Entries: journal/2026-12-02-tied-to-porch-post.md ("she's a girl and can't be punished")
 
 ---
 
