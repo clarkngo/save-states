@@ -58,7 +58,7 @@ A skill or belief only earned by going through the Boss Fight / Grinding / Perma
 
 ### 17. Easter Egg — 🟡 collecting
 A specific game/movie/show hit at the exact right moment, and why it landed.
-- Entries: —
+- Entries: journal/2026-12-02-first-movie-aladdin.md, journal/2026-12-02-rendezvous-ff7.md
 
 ### 18. Achievement Unlocked — 🟡 collecting
 Something you're quietly proud of that no one gave you credit for.
